@@ -4,7 +4,7 @@ import { debounce } from 'lodash-es';
 type CallbackFunction = (...args: any[]) => any;
 
 const useDebounce = <T extends CallbackFunction>(callback: T, delay: number = 300): (() => void) => {
-    const ref = useRef<T>();
+    const ref = useRef<T>(callback);
 
     useEffect(() => {
         ref.current = callback;

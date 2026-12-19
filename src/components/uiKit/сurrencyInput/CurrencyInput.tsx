@@ -1,5 +1,4 @@
 import React, {
-    FC,
     useState,
     useEffect,
     useRef,
@@ -7,7 +6,7 @@ import React, {
     useMemo,
     useImperativeHandle,
 } from 'react';
-import { ReactComponent as CloseIcon } from "@resources/icons/close.svg";
+import CloseIcon from "@resources/icons/close.svg?react";
 import { CurrencyInputProps } from './CurrencyInputProps';
 import {
     isNumber,
@@ -29,7 +28,7 @@ import IconButton from '../iconButton/IconButton';
     -split some features
     -improve adornment elements (hove/blur event)
 */
-export const CurrencyInput: FC<CurrencyInputProps> = forwardRef<
+export const CurrencyInput = forwardRef<
     HTMLInputElement,
     CurrencyInputProps
 >(

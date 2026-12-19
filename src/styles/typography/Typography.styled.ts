@@ -78,9 +78,9 @@ const fonts = {
     grayBold: css`
     `,
     higher: css`
-      color: ${({ theme }) => theme.colors.typo.light.higher};
+      color: ${({ theme }) => theme.light.colors.typo.higher};
       path {
-          fill: ${({ theme }) => theme.colors.typo.light.higher};
+          fill: ${({ theme }) => theme.light.colors.typo.higher};
       }
   `,
 };

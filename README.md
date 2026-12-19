@@ -2,21 +2,25 @@
 
 Currency exchange rate monitoring application based on [NBP Web API](https://api.nbp.pl/en.html#info).
 
+Built with React, TypeScript, styled-components and [Vite](https://vite.dev/).
+
 ## Available Scripts
 
 In the project directory, you can run:
 
-### `npm start`
+### `npm start` (or `npm run dev`)
 
 Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
+Open [http://localhost:5555](http://localhost:5555) to view it in the browser.
+
+### `npm test`
+
+Runs the unit tests with [Vitest](https://vitest.dev/) in watch mode. Use `npx vitest run` for a single run.
 
 ### `npm run build`
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+Type-checks the project and builds the app for production to the `build` folder.
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+### `npm run preview`
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+Serves the production build locally.

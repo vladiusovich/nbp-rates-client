@@ -1,5 +1,5 @@
 import { useEffect, useRef, useMemo } from 'react';
-import { debounce } from 'lodash-es';
+import debounce from '@helpers/debounce';
 
 type CallbackFunction = (...args: any[]) => any;
 
